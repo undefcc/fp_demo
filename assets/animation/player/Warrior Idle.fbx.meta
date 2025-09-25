@@ -1,0 +1,135 @@
+{
+  "ver": "2.1.4",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "105a2d32-642a-4d78-a5ec-77e755e88147",
+  "files": [
+    "__original-animation-0.cconb"
+  ],
+  "subMetas": {
+    "71ea1": {
+      "importer": "gltf-mesh",
+      "uuid": "105a2d32-642a-4d78-a5ec-77e755e88147@71ea1",
+      "displayName": "",
+      "id": "71ea1",
+      "name": "tess:StickMan.mesh",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.1.0",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c2696": {
+      "importer": "gltf-animation",
+      "uuid": "105a2d32-642a-4d78-a5ec-77e755e88147@c2696",
+      "displayName": "",
+      "id": "c2696",
+      "name": "Idle.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 11.458333015441895
+        },
+        "events": []
+      },
+      "ver": "1.0.16",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "105a2d32-642a-4d78-a5ec-77e755e88147@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 28
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "33c1a": {
+      "importer": "gltf-material",
+      "uuid": "105a2d32-642a-4d78-a5ec-77e755e88147@33c1a",
+      "displayName": "",
+      "id": "33c1a",
+      "name": "tess:StickManSG1.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2a42a": {
+      "importer": "gltf-scene",
+      "uuid": "105a2d32-642a-4d78-a5ec-77e755e88147@2a42a",
+      "displayName": "",
+      "id": "2a42a",
+      "name": "Warrior Idle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "legacyFbxImporter": false,
+    "animationImportSettings": [
+      {
+        "name": "mixamo.com",
+        "duration": 11.458333015441895,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Idle",
+            "from": 0,
+            "to": 11.458333015441895,
+            "wrapMode": 2
+          }
+        ]
+      }
+    ],
+    "redirect": "105a2d32-642a-4d78-a5ec-77e755e88147@2a42a",
+    "assetFinder": {
+      "meshes": [
+        "105a2d32-642a-4d78-a5ec-77e755e88147@71ea1"
+      ],
+      "skeletons": [
+        "105a2d32-642a-4d78-a5ec-77e755e88147@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "105a2d32-642a-4d78-a5ec-77e755e88147@33c1a"
+      ],
+      "scenes": [
+        "105a2d32-642a-4d78-a5ec-77e755e88147@2a42a"
+      ]
+    }
+  }
+}

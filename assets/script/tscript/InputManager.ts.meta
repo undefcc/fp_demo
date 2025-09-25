@@ -1,0 +1,14 @@
+{
+  "ver": "4.0.22",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "786345ec-2248-4810-92c1-d428791887a4",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "importAsPlugin": false,
+    "moduleId": "project:///assets/script/tscript/core/InputManager.js",
+    "importerSettings": 0,
+    "simulateGlobals": []
+  }
+}

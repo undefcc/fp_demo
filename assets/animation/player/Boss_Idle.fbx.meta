@@ -1,0 +1,135 @@
+{
+  "ver": "2.1.4",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "fe71249c-1f0d-4670-b05e-b1a396072dc7",
+  "files": [
+    "__original-animation-0.cconb"
+  ],
+  "subMetas": {
+    "71ea1": {
+      "importer": "gltf-mesh",
+      "uuid": "fe71249c-1f0d-4670-b05e-b1a396072dc7@71ea1",
+      "displayName": "",
+      "id": "71ea1",
+      "name": "tess:StickMan.mesh",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.1.0",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5f837": {
+      "importer": "gltf-animation",
+      "uuid": "fe71249c-1f0d-4670-b05e-b1a396072dc7@5f837",
+      "displayName": "",
+      "id": "5f837",
+      "name": "Idle2.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 8.291666984558105
+        },
+        "events": []
+      },
+      "ver": "1.0.16",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "fe71249c-1f0d-4670-b05e-b1a396072dc7@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 28
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "33c1a": {
+      "importer": "gltf-material",
+      "uuid": "fe71249c-1f0d-4670-b05e-b1a396072dc7@33c1a",
+      "displayName": "",
+      "id": "33c1a",
+      "name": "tess:StickManSG1.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f17f0": {
+      "importer": "gltf-scene",
+      "uuid": "fe71249c-1f0d-4670-b05e-b1a396072dc7@f17f0",
+      "displayName": "",
+      "id": "f17f0",
+      "name": "Boss_Idle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "legacyFbxImporter": false,
+    "animationImportSettings": [
+      {
+        "name": "mixamo.com",
+        "duration": 8.291666984558105,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Idle2",
+            "from": 0,
+            "to": 8.291666984558105,
+            "wrapMode": 2
+          }
+        ]
+      }
+    ],
+    "redirect": "fe71249c-1f0d-4670-b05e-b1a396072dc7@f17f0",
+    "assetFinder": {
+      "meshes": [
+        "fe71249c-1f0d-4670-b05e-b1a396072dc7@71ea1"
+      ],
+      "skeletons": [
+        "fe71249c-1f0d-4670-b05e-b1a396072dc7@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "fe71249c-1f0d-4670-b05e-b1a396072dc7@33c1a"
+      ],
+      "scenes": [
+        "fe71249c-1f0d-4670-b05e-b1a396072dc7@f17f0"
+      ]
+    }
+  }
+}
